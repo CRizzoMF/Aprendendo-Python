@@ -10,45 +10,17 @@ Repositório criado para armazenar meus exercícios, anotações e projetos simp
 
 
 
-\* Comentários
-
-\* Tipos de dados
-
-\* Input
-
-\* If / Else / Elif
-
-\* While
-
-\* For
-
-\* Break
-
-\* Continue
-
-\* Contadores
-
-\* Lógica de programação
-
-
-
-\## Exercícios
-
-
-
-Alguns exercícios presentes no repositório:
-
-
-
-\* Sistema de login
-
-\* Verificação de notas
-
-\* Classificação por idade
-
-\* Números pares
-
-\* Loops e validações
+* Comentários
+* Tipos de dados
+* Input
+* If / Else / Elif
+* While
+* For
+* Break
+* Continue
+* Contadores
+* Lógica de programação
+* Listas e métodos de listas
 
 
 
@@ -77,6 +49,4 @@ Estou estudando Python como base para entrar na área de Cybersecurity e desenvo
 
 
 Este repositório acompanha minha evolução nos estudos, então os exercícios e projetos vão aumentando de dificuldade com o tempo.
-
-
 
